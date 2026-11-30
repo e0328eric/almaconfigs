@@ -216,3 +216,555 @@ bars:
 2026-11-27 16:01:52,750 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
 2026-11-27 16:01:52,760 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
 2026-11-27 16:01:52,763 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Almagest’s AirPods Pro)' (44100 Hz, 2 ch, 32-bit float)
+2026-11-27 16:08:28,522 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-27 16:08:28,536 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-27 16:08:28,536 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-27 16:08:28,543 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-27 16:08:28,557 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-27 17:15:50,003 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-27 17:15:50,005 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-27 17:15:50,006 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-27 17:15:50,150 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-27 17:15:50,150 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-27 17:15:50,257 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-27 17:15:50,347 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-27 17:15:50,615 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-27 17:15:50,631 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-27 17:15:50,750 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-27 17:15:50,770 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-27 17:15:50,862 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-27 17:15:50,968 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-27 17:15:53,179 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-27 17:15:53,183 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-27 17:15:53,184 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-27 17:15:53,188 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-27 17:15:53,188 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-27 17:15:53,198 [INFO] [Dummy-6] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-27 17:15:53,215 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-27 17:48:58,249 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Almagest’s AirPods Pro)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-27 17:49:08,414 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-27 18:29:23,910 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-27 18:29:23,921 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-27 18:29:23,922 [INFO] [Dummy-6] [root/windows_notification.py:122]: Notification service stopped
+2026-11-27 18:29:23,936 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-27 18:29:23,966 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-27 19:54:18,529 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-27 19:54:18,530 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-27 19:54:18,530 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-27 19:54:18,593 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-27 19:54:18,593 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-27 19:54:18,669 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-27 19:54:18,729 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-27 19:54:18,947 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-27 19:54:18,954 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-27 19:54:19,035 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-27 19:54:19,044 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-27 19:54:19,074 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-27 19:54:19,164 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-27 19:54:20,968 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-27 19:54:20,985 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-27 19:54:20,985 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-27 19:54:20,988 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-27 19:54:20,988 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-27 19:54:21,004 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Almagest’s AirPods Pro)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-27 19:54:21,007 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-27 19:54:26,690 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-27 20:53:25,794 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Almagest’s AirPods Pro)' (44100 Hz, 2 ch, 32-bit float)
+2026-11-27 20:53:29,748 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-27 20:57:58,448 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphones (Almagest’s AirPods Pro)' (44100 Hz, 2 ch, 32-bit float)
+2026-11-27 20:58:14,143 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-27 21:21:26,834 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-27 21:21:26,850 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-27 21:21:26,853 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-27 21:21:26,860 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-27 21:21:26,901 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-27 21:47:59,679 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-27 21:47:59,681 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-27 21:47:59,682 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-27 21:48:00,061 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-27 21:48:00,061 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-27 21:48:00,459 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-27 21:48:00,769 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-27 21:48:01,529 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-27 21:48:01,574 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-27 21:48:02,052 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-27 21:48:02,126 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-27 21:48:02,385 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-27 21:48:02,798 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-27 21:48:04,458 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-27 21:48:04,476 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-27 21:48:04,476 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-27 21:48:04,478 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-27 21:48:04,479 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-27 21:48:04,502 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-27 21:48:04,686 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-27 21:52:35,362 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-27 21:52:35,396 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-27 21:52:35,396 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-27 21:52:35,404 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-27 21:52:35,420 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-27 21:52:35,803 [WARNING] [MainThread] [glazewm_client/client.py:134]: WebSocket error: SocketError.RemoteHostClosedError. Reconnecting...
+2026-11-27 23:32:03,961 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-27 23:32:03,967 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-27 23:32:03,969 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-27 23:32:04,314 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-27 23:32:04,314 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-27 23:32:04,602 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-27 23:32:04,899 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-27 23:32:05,668 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-27 23:32:05,711 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-27 23:32:06,030 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-27 23:32:06,083 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-27 23:32:06,329 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-27 23:32:06,633 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-27 23:32:08,711 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-27 23:32:08,730 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-27 23:32:08,730 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-27 23:32:08,733 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-27 23:32:08,733 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-27 23:32:08,754 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-27 23:32:08,754 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-28 01:00:10,574 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 01:00:10,614 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 01:00:10,615 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 01:00:10,628 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 01:00:10,657 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 09:13:55,561 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 09:13:55,562 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 09:13:55,562 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 09:13:55,757 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-28 09:13:55,757 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-28 09:13:55,828 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-28 09:13:55,905 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-28 09:13:56,114 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-28 09:13:56,121 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-28 09:13:56,199 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 09:13:56,208 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 09:13:56,245 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 09:13:56,332 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 09:13:58,421 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 09:13:58,424 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 09:13:58,424 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 09:13:58,425 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-28 09:13:58,426 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 09:13:58,443 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 09:13:58,630 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-28 10:24:21,519 [WARNING] [MainThread] [glazewm_client/client.py:134]: WebSocket error: SocketError.RemoteHostClosedError. Reconnecting...
+2026-11-28 10:24:21,529 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 10:24:21,543 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 10:24:21,544 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 10:24:21,556 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 10:24:21,578 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 10:24:22,996 [WARNING] [MainThread] [glazewm_client/client.py:134]: WebSocket error: SocketError.RemoteHostClosedError. Reconnecting...
+2026-11-29 17:49:19,256 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-29 17:49:19,258 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-29 17:49:19,259 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-29 17:49:19,618 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-29 17:49:19,619 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-29 17:49:19,893 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-29 17:49:20,017 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-29 17:49:20,347 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-29 17:49:20,358 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-29 17:49:20,485 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 2 monitors
+2026-11-29 17:49:20,498 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-29 17:49:20,555 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-29 17:49:20,677 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-29 17:49:21,594 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-29 17:49:21,600 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-29 17:49:21,600 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-29 17:49:21,601 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-29 17:49:21,601 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-29 17:49:21,613 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-29 17:49:21,779 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-29 17:51:24,073 [WARNING] [MainThread] [wallpaper_engine/engine.py:335]: Could not locate WorkerW. Wallpaper animation skipped. (Windows OS animation must be enabled.)
+2026-11-29 17:51:30,240 [WARNING] [MainThread] [wallpaper_engine/engine.py:335]: Could not locate WorkerW. Wallpaper animation skipped. (Windows OS animation must be enabled.)
+2026-11-29 20:21:11,243 [INFO] [MainThread] [root/controller.py:44]: Exiting Application from tray...
+2026-11-29 20:21:11,344 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-29 20:21:11,435 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-29 20:21:11,443 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-29 20:21:11,444 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-29 20:21:11,452 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-29 20:21:11,474 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-30 13:03:19,277 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-30 13:03:19,278 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-30 13:03:19,278 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-30 13:03:19,497 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-30 13:03:19,497 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-30 13:03:19,926 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-30 13:03:20,185 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-30 13:03:21,052 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-30 13:03:21,105 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-30 13:03:21,597 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 4 monitors
+2026-11-30 13:03:21,634 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-30 13:03:21,869 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-30 13:03:22,292 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-30 13:03:23,991 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-30 13:03:23,999 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-30 13:03:23,999 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-30 13:03:24,001 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-30 13:03:24,001 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-30 13:03:24,019 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-30 13:03:24,147 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+Windows fatal exception: code 0x80010108
+
+Thread 0x00006da4 [SystrayMonitor] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\utils.py", line 144 in start_message_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_monitor.py", line 93 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 61 in run
+
+Thread 0x0000223c [Thread-6] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005dfc [Thread-7] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000046f4 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 778 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 2026 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 678 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 707 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\widgets\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x00002504 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x00002500 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003afc [BrightnessDDCPoll] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 266 in _ddc_poll_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000064d0 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000670c [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\memory\memory_api.py", line 247 in run
+
+Thread 0x00000908 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\cpu\cpu_api.py", line 343 in run
+
+Thread 0x00002894 [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 175 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00006d2c [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x00007d44 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000637c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000096c (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+Windows fatal exception: code 0x80010108
+
+Thread 0x00006da4 [SystrayMonitor] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\utils.py", line 144 in start_message_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_monitor.py", line 93 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 61 in run
+
+Thread 0x0000223c [Thread-6] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005dfc [Thread-7] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000046f4 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 778 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 2026 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 678 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 707 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\widgets\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x00002504 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x00002500 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003afc [BrightnessDDCPoll] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 266 in _ddc_poll_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000064d0 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000670c [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\memory\memory_api.py", line 247 in run
+
+Thread 0x00000908 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\cpu\cpu_api.py", line 343 in run
+
+Thread 0x00002894 [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 175 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00006d2c [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x00007d44 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000637c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000096c (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qt_css_engine\engine\cascade.py", line 93 in collect
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qt_css_engine\engine\evaluator.py", line 191 in collect_rule_state
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qt_css_engine\engine\evaluator.py", line 156 in _collect_state
+  <invalid frame>
+Windows fatal exception: code 0x80010108
+
+Thread 0x00006da4 [SystrayMonitor] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\utils.py", line 144 in start_message_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_monitor.py", line 93 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 61 in run
+
+Thread 0x0000223c [Thread-6] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005dfc [Thread-7] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000046f4 [WindowsNotificationEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 778 in _poll
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 2026 in _run_once
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 678 in run_forever
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\base_events.py", line 707 in run_until_complete
+  File "D:\a\yasb\yasb\src\core\widgets\services\notifications\windows_notification.py", line 109 in run
+
+Thread 0x00002504 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x00002500 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003afc [BrightnessDDCPoll] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 266 in _ddc_poll_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000064d0 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000670c [MemoryWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\memory\memory_api.py", line 247 in run
+
+Thread 0x00000908 [CpuWorker] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\cpu\cpu_api.py", line 343 in run
+
+Thread 0x00002894 [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 175 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00006d2c [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x00007d44 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000637c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000096c (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-11-30 15:13:05,816 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-30 15:13:05,817 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-30 15:13:05,820 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-30 15:13:05,927 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-30 15:13:07,038 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-30 15:13:07,223 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-30 15:13:07,264 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-30 15:13:07,265 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-30 15:13:07,306 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-30 15:13:07,361 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-30 15:13:10,117 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-30 15:13:10,119 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-30 15:13:10,120 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-30 15:13:10,238 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-30 15:13:10,238 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-30 15:13:10,474 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-30 15:13:10,695 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-30 15:13:11,356 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-30 15:13:11,379 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-30 15:13:11,648 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 4 monitors
+2026-11-30 15:13:11,681 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-30 15:13:11,820 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-30 15:13:12,099 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-30 15:13:13,650 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-30 15:13:13,846 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-30 15:13:15,106 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-30 15:13:15,106 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-30 15:13:15,110 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-30 15:13:15,110 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-30 15:13:15,686 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-30 15:13:28,477 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-30 15:13:28,477 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-30 15:13:28,478 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-30 15:13:28,584 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-30 15:13:28,593 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-30 15:13:28,916 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-30 15:13:28,918 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-30 15:13:28,919 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-30 15:13:28,923 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-30 15:13:28,940 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-30 15:13:29,531 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-30 15:13:29,531 [INFO] [MainThread] [root/single_instance.py:36]: Waiting for previous YASB instance to exit...
+2026-11-30 15:13:31,034 [INFO] [MainThread] [root/single_instance.py:41]: Previous instance exited, continuing startup.
+2026-11-30 15:13:31,035 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-30 15:13:31,035 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-30 15:13:31,125 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarAlignment: 'center' - Use 'align' instead.
+2026-11-30 15:13:31,125 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] BarBlurEffect: 'acrylic' - No longer supported and can be removed from the config.
+2026-11-30 15:13:31,221 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmTilingDirectionConfig: 'btn_shadow' - Use CSS box-shadow instead.
+2026-11-30 15:13:31,314 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] GlazewmWorkspacesConfig: 'hide_empty_workspaces' - No longer supported and can be removed from the config.
+2026-11-30 15:13:31,572 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] CpuConfig: 'animation' - Use CSS animations instead.
+2026-11-30 15:13:31,590 [WARNING] [MainThread] [deprecation/deprecation.py:181]: [DEPRECATED] MemoryConfig: 'animation' - Use CSS animations instead.
+2026-11-30 15:13:31,716 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 4 monitors
+2026-11-30 15:13:31,734 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-30 15:13:31,825 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-30 15:13:31,962 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-30 15:13:32,911 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-30 15:13:32,962 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speakers (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-11-30 15:13:34,247 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-30 15:13:34,247 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-30 15:13:34,250 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\almag\.config\yasb
+2026-11-30 15:13:34,250 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-30 15:13:34,717 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)

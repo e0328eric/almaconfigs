@@ -9,7 +9,7 @@ glazewm:
 bars:
   primary-bar:
     enabled: true
-    screens: ["primary"]
+    screens: ["**"]
     class_name: "yasb-bar"
     alignment:
       position: "top"
@@ -42,7 +42,7 @@ bars:
         "glazewm_workspaces",
         "lines",
         # "komorebi_active_layout",
-        # "komorebi_workspaces", 
+        # "komorebi_workspaces",
         # "active_window",
         "taskbar"
       ]
@@ -168,7 +168,7 @@ widgets:
           thickness: 3
           color: "#89dceb"
           background_color: "#1e1e2e"
-          animation: true 
+          animation: true
         animation:
           enabled: true
           type: FadeInOut
@@ -216,7 +216,7 @@ widgets:
       animation:
         enabled: true
         type: FadeInOut
-        duration: 200 
+        duration: 200
       callbacks:
         on_left: "toggle_menu"
         on_right: "toggle_menu"
@@ -244,7 +244,7 @@ widgets:
         enabled: false
         tiling_label: "Tiling"
         floating_label: "Floating"
-      app_icons: 
+      app_icons:
         enabled_populated: false
         enabled_active: false
         size: 12
