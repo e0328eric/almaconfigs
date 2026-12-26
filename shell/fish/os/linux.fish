@@ -42,21 +42,21 @@ function l
     ls -al $argv
 end
 
-function oldrm
-    /usr/bin/env -S rm $argv
-end
-
-function rm
-    chre rm $argv
-end
+# function oldrm
+#     /usr/bin/env -S rm $argv
+# end
+# 
+# function rm
+#     chre rm $argv
+# end
 
 function start
     xdg-open $argv
 end
 
-function ls
-    eza --icons $argv
-end
+# function ls
+#     eza --icons $argv
+# end
 
 function o
     /usr/bin/xdg-open $argv &
@@ -175,6 +175,10 @@ end
 
 function seminar
     cd ~/pCloud/TeX_Documents/Seminar
+end
+
+function papers
+    cd ~/pCloud/TeX_Documents/Papers
 end
 
 function cfmtcp
