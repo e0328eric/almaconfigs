@@ -232,3 +232,10 @@ animation_type_close = "fade"
 [[rule.tag_rule]]
 id = "*"
 layout_name = "scroller"
+
+# Window Rules
+# Wine windows (app_id is the exe name, e.g. notepad.exe): float, open without focus
+[[rule.window_rule]]
+app_id = '\.exe$'
+is_floating = 1
+is_open_silent = 1
