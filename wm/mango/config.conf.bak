@@ -2,19 +2,12 @@
 exec_once = qs -p ~/Github/alma-quickshell
 exec_once = fcitx5 -d
 exec_once = synology-drive
-#exec = kanshi
-#exec = awww-daemon --format xrgb
-#exec = qs -c noctalia-shell --no-duplicate
-#exec-once = vicinae server
+exec_once = wl-paste --type text --watch cliphist store
+exec_once = wl-paste --type image --watch cliphist store
 #exec-once = nm-applet --indicator
 #exec-once = /usr/lib/polkit-kde-authentication-agent-1 # Note: On NixOS this path might differ; check your Polkit package
-#exec-once = wl-paste --type text --watch cliphist store
-#exec-once = wl-paste --type image --watch cliphist store
 #exec-once = hash dbus-update-activation-environment 2>/dev/null
 #exec-once = dbus-update-activation-environment --systemd
-#exec-once = hypridle
-
-# monitor settings
 
 # environment variables
 env=QT_IM_MODULE,fcitx
@@ -100,10 +93,10 @@ cursor_theme = LilpaTheme
 bind = SUPER            , Return, spawn_shell, kitty
 bind = SUPER+SHIFT      , Return, spawn_shell, vivaldi-stable
 #bind = SUPER+CTRL+SHIFT , Return, spawn_shell, qutebrowser --target private-window
-bind = SUPER            , Space , spawn_shell, vicinae toggle
+bind = SUPER            , Space , spawn_shell, qs ipc -p ~/Github/alma-quickshell call launcher toggle
 bind = SUPER            , E     , spawn_shell, nemo
 bind = SUPER+SHIFT      , Q     , killclient
-bind = SUPER+SHIFT      , X     , spawn_shell, /home/almagest/.config/alma-scripts/LockScreen.sh
+bind = SUPER+SHIFT      , X     , spawn_shell, qs ipc -p ~/Github/alma-quickshell call lock lock
 bind = SUPER+SHIFT      , R     , reload_config
 
 # screenshots
@@ -178,18 +171,18 @@ bind = SUPER+CTRL,       S, spawn_shell, mmsg -s -d set_proportion,0.75
 bind = SUPER+SHIFT+CTRL, S, spawn_shell, mmsg -s -d set_proportion,0.25
 
 # volume / brightness
-bind=NONE,XF86AudioRaiseVolume,spawn_shell,/home/almagest/.config/alma-scripts/VolumeBrightnessPlain.sh volume_up
-bind=NONE,XF86AudioLowerVolume,spawn_shell,/home/almagest/.config/alma-scripts/VolumeBrightnessPlain.sh volume_down
-bind=NONE,XF86AudioMute,spawn_shell,/home/almagest/.config/alma-scripts/VolumeBrightnessPlain.sh volume_mute
-bind=NONE,XF86AudioMicMute,spawn_shell,wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle
-bind=NONE,XF86MonBrightnessUp,spawn_shell,/home/almagest/.config/alma-scripts/VolumeBrightnessPlain.sh brightness_up
-bind=NONE,XF86MonBrightnessDown,spawn_shell,/home/almagest/.config/alma-scripts/VolumeBrightnessPlain.sh brightness_down
+bindl=NONE,XF86AudioRaiseVolume,spawn_shell,qs ipc -p ~/Github/alma-quickshell call volume up
+bindl=NONE,XF86AudioLowerVolume,spawn_shell,qs ipc -p ~/Github/alma-quickshell call volume down
+bindln=NONE,XF86AudioMute,spawn_shell,qs ipc -p ~/Github/alma-quickshell call volume mute
+bindln=NONE,XF86AudioMicMute,spawn_shell,qs ipc -p ~/Github/alma-quickshell call volume muteMicrophone
+bindl=NONE,XF86MonBrightnessUp,spawn_shell,qs ipc -p ~/Github/alma-quickshell call brightness up
+bindl=NONE,XF86MonBrightnessDown,spawn_shell,qs ipc -p ~/Github/alma-quickshell call brightness down
 
 # media transport
-bind = NONE, XF86AudioPrev , spawn_shell, playerctl previous
-bind = NONE, XF86AudioNext , spawn_shell, playerctl next
+bindln = NONE, XF86AudioPrev , spawn_shell, qs ipc -p ~/Github/alma-quickshell call media previous
+bindln = NONE, XF86AudioNext , spawn_shell, qs ipc -p ~/Github/alma-quickshell call media next
 #bind = NONE, XF86AudioPause, spawn_shell, playerctl play-pause
-bind = NONE, XF86AudioPlay , spawn_shell, playerctl play-pause
+bindln = NONE, XF86AudioPlay , spawn_shell, qs ipc -p ~/Github/alma-quickshell call media playPause
 
 # mouse
 mousebind = SUPER      , btn_left, moveresize, curmove

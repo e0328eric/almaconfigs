@@ -1,0 +1,234 @@
+[global]
+
+# Autostarts
+exec_once = [
+    "qs -p ~/Github/alma-quickshell",
+    "fcitx5 -d",
+    "synology-drive",
+    "wl-paste --type text --watch cliphist store",
+    "wl-paste --type image --watch cliphist store",
+    #"nm-applet --indicator",
+    #"/usr/lib/polkit-kde-authentication-agent-1", # Note: On NixOS this path might differ; check your Polkit package
+    #"hash dbus-update-activation-environment 2>/dev/null",
+    #"dbus-update-activation-environment --systemd",
+]
+
+# Inputs
+sloppy_focus               = 0  # disable focus follows the mouse cursor
+trackpad_natural_scrolling = 1
+
+# Layout
+# Scroller Layout
+scroller_structs            = 7
+scroller_default_proportion = 0.5
+scroller_proportion_preset  = [0.5, 1.0]
+
+# Overview
+enable_hotarea = 0
+
+# Themes
+# border settings
+border_px            = 3  # Border width in pixels
+gap_inner_horizontal = 7  # Horizontal inner gap (between windows).
+gap_inner_vertical   = 7  # Vertical inner gap.
+gap_outer_horizontal = 7  # Horizontal outer gap (between windows and screen edges).
+gap_outer_vertical   = 7  # Vertical outer gap.
+border_color         = 0x182545ff
+focus_color          = 0x01ccffff
+
+# cursor theme
+cursor_size  = 32
+cursor_theme = "LilpaTheme"
+
+# Animations
+animation_type_open  = "fade"
+animation_type_close = "fade"
+
+# environment variables
+[env]
+"QT_IM_MODULE"                 = "fcitx"
+"XMODIFIERS"                   = "@im=fcitx"
+"SDL_IM_MODULE"                = "fcitx"
+"GDK_SCALE"                    = "1.0"
+"GDK_DPI_SCALE"                = "0.8"
+"HYPRCURSOR_SIZE"              = "32"
+"XCURSOR_SIZE"                 = "32"
+"QT_CURSOR_SIZE"               = "32"
+"GRIM_DEFAULT_DIR"             = "~/Documents/Screenshots"
+"GTK_THEME"                    = "Adwaita:dark"
+"QT_STYLE_OVERRIDE"            = "Adwaita-Dark"
+"XDG_SESSION_TYPE"             = "wayland"
+"XDG_SESSION_DESKTOP"          = "niri"
+"SDL_VIDEODRIVER"              = "wayland"
+"WLR_NO_HARDWARE_CURSORS"      = "1"
+"LIBVA_DRIVER_NAME"            = "nvidia"
+"__GLX_VENDOR_LIBRARY_NAME"    = "nvidia"
+"ELECTRON_OZONE_PLATFORM_HINT" = "auto"
+"MOZ_DISABLE_RDD_SANDBOX"      = "1"
+"MOZ_ENABLE_WAYLAND"           = "1"
+
+# Keybinds
+## Keybind Syntax
+## Key bindings follow this format:
+##
+## [bind.<key_mode>.<flags>]
+## "MODIFIERS+KEY" = "COMMAND,PARAMETERS"
+## - Modifiers: SUPER, CTRL, ALT, SHIFT (combine with +; leave out for no modifier).
+## - Key: Key name (from xev or wev) or code (e.g., code:24 for q).
+## - Flags (optional, combine with ., e.g. [bind.default.lock.norepeat])
+## lock:     Works even when screen is locked.
+## sym:      Uses keysym instead of keycode.
+## release:  Triggers on key release instead of press.
+## pass:     Pass key event to client.
+## conflict: Allows several binds on the same key.
+## norepeat: Does not repeat while the key is held.
+##
+## Touchpad Gestures
+## [gesturebind.<key_mode>]
+## "MODIFIERS+DIRECTION+FINGERS" = "COMMAND,PARAMETERS"
+## - Modifiers: required here, use NONE for no modifier
+## - Direction: up, down, left, right
+## - Fingers: 3 or 4
+##
+## A table runs until the next [header], so new [global] / [env] options
+## have to go above this point.
+
+[bind.default]
+
+# main app binds
+"SUPER+Return"       = "spawn_shell,kitty"
+"SUPER+SHIFT+Return" = "spawn_shell,vivaldi-stable"
+#"SUPER+CTRL+SHIFT+Return" = "spawn_shell,qutebrowser --target private-window"
+"SUPER+Space"        = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call launcher toggle"
+"SUPER+E"            = "spawn_shell,nemo"
+"SUPER+SHIFT+Q"      = "killclient"
+"SUPER+SHIFT+X"      = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call lock lock"
+"SUPER+SHIFT+R"      = "reload_config"
+
+# screenshots
+"SUPER+SHIFT+P" = "spawn_shell,eens area"
+
+# window state
+"SUPER+F"       = "togglefloating"
+"SUPER+SHIFT+F" = "togglefullscreen"
+"SUPER+M"       = "toggleglobal"
+
+# Set specific layout
+"SUPER+T" = "setlayout,tile"
+"SUPER+S" = "setlayout,scroller"
+
+# cycle through layouts
+"CTRL+ALT+Space" = "switch_layout"
+
+# focus
+"SUPER+left"  = "focusdir,left"
+"SUPER+right" = "focusdir,right"
+"SUPER+up"    = "focusdir,up"
+"SUPER+down"  = "focusdir,down"
+
+# move/swap tiled window positions
+"SUPER+SHIFT+left"  = "exchange_client,left"
+"SUPER+SHIFT+right" = "exchange_client,right"
+"SUPER+SHIFT+up"    = "exchange_client,up"
+"SUPER+SHIFT+down"  = "exchange_client,down"
+
+# focus monitor
+"SUPER+CTRL+left"  = "focusmon,left"
+"SUPER+CTRL+right" = "focusmon,right"
+"SUPER+CTRL+up"    = "focusmon,up"
+"SUPER+CTRL+down"  = "focusmon,down"
+
+# move window into other monitor
+"SUPER+CTRL+SHIFT+left"  = "tagmon,left"
+"SUPER+CTRL+SHIFT+right" = "tagmon,right"
+"SUPER+CTRL+SHIFT+up"    = "tagmon,up"
+"SUPER+CTRL+SHIFT+down"  = "tagmon,down"
+
+# move workspaces
+"SUPER+1" = "view,1"
+"SUPER+2" = "view,2"
+"SUPER+3" = "view,3"
+"SUPER+4" = "view,4"
+"SUPER+5" = "view,5"
+"SUPER+6" = "view,6"
+"SUPER+7" = "view,7"
+"SUPER+8" = "view,8"
+"SUPER+9" = "view,9"
+
+# place windows into workspaces
+"SUPER+SHIFT+1" = "tag,1"
+"SUPER+SHIFT+2" = "tag,2"
+"SUPER+SHIFT+3" = "tag,3"
+"SUPER+SHIFT+4" = "tag,4"
+"SUPER+SHIFT+5" = "tag,5"
+"SUPER+SHIFT+6" = "tag,6"
+"SUPER+SHIFT+7" = "tag,7"
+"SUPER+SHIFT+8" = "tag,8"
+"SUPER+SHIFT+9" = "tag,9"
+
+"SUPER+SHIFT+Z" = "toggleoverview"
+
+# floating resize only
+"SUPER+ALT+SHIFT+left"  = "resizewin,-10,+0"
+"SUPER+ALT+SHIFT+right" = "resizewin,+10,+0"
+"SUPER+ALT+SHIFT+up"    = "resizewin,+0,-10"
+"SUPER+ALT+SHIFT+down"  = "resizewin,+0,+10"
+
+# resize windows for scroller mode
+"SUPER+SHIFT+S"      = "switch_proportion_preset"
+"SUPER+CTRL+S"       = "set_proportion,0.75"
+"SUPER+SHIFT+CTRL+S" = "set_proportion,0.25"
+
+# media transport
+#"XF86AudioPause" = "spawn_shell,playerctl play-pause"
+
+# also work on the lock screen
+[bind.default.lock]
+
+# volume / brightness
+"XF86AudioRaiseVolume"  = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call volume up"
+"XF86AudioLowerVolume"  = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call volume down"
+"XF86MonBrightnessUp"   = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call brightness up"
+"XF86MonBrightnessDown" = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call brightness down"
+
+# also work on the lock screen, without repeating while held
+[bind.default.lock.norepeat]
+
+# volume
+"XF86AudioMute"    = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call volume mute"
+"XF86AudioMicMute" = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call volume muteMicrophone"
+
+# media transport
+"XF86AudioPrev" = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call media previous"
+"XF86AudioNext" = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call media next"
+"XF86AudioPlay" = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call media playPause"
+
+# mouse
+[mousebind.default]
+"SUPER+btn_left"       = "moveresize,curmove"
+"SUPER+SHIFT+btn_left" = "moveresize,curresize"
+
+[gesturebind.default]
+
+# 3-finger: Window focus
+"NONE+left+3"   = "viewtoright_have_client"
+"NONE+right+3"  = "viewtoleft_have_client"
+"SUPER+left+3"  = "tagtoright"
+"SUPER+right+3" = "tagtoleft"
+#"NONE+up+3"    = "focusdir,up"
+#"NONE+down+3"  = "focusdir,down"
+
+# 4-finger: Workspace navigation
+"NONE+left+4"   = "viewtoright_have_client"
+"NONE+right+4"  = "viewtoleft_have_client"
+"SUPER+left+4"  = "tagtoright"
+"SUPER+right+4" = "tagtoleft"
+"NONE+up+4"     = "toggleoverview"
+"NONE+down+4"   = "toggleoverview"
+
+# Tag Rules
+# Use the scroller layout on all tags
+# (for exceptions, add another block with id = 1-9 below this one)
+[[rule.tag_rule]]
+id = "*"
+layout_name = "scroller"

@@ -39,7 +39,7 @@ function t
 end
 
 function l
-    ls -al $argv
+    fls -al $argv
 end
 
 # function oldrm
@@ -54,9 +54,9 @@ function start
     xdg-open $argv
 end
 
-# function ls
-#     eza --icons $argv
-# end
+function ls
+    fls --icons $argv
+end
 
 function o
     /usr/bin/xdg-open $argv &
