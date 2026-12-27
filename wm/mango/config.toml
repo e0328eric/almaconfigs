@@ -94,19 +94,15 @@ animation_type_close = "fade"
 ## have to go above this point.
 
 [bind.default]
-
 # main app binds
-"SUPER+Return"       = "spawn_shell,kitty"
+"SUPER+Return"       = "spawn_shell,wst"
 "SUPER+SHIFT+Return" = "spawn_shell,vivaldi-stable"
 #"SUPER+CTRL+SHIFT+Return" = "spawn_shell,qutebrowser --target private-window"
 "SUPER+Space"        = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call launcher toggle"
-"SUPER+E"            = "spawn_shell,nemo"
+"SUPER+E"            = "spawn_shell,caja"
 "SUPER+SHIFT+Q"      = "killclient"
 "SUPER+SHIFT+X"      = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call lock lock"
 "SUPER+SHIFT+R"      = "reload_config"
-
-# screenshots
-"SUPER+SHIFT+P" = "spawn_shell,eens area"
 
 # window state
 "SUPER+F"       = "togglefloating"
@@ -175,12 +171,23 @@ animation_type_close = "fade"
 "SUPER+ALT+SHIFT+down"  = "resizewin,+0,+10"
 
 # resize windows for scroller mode
-"SUPER+SHIFT+S"      = "switch_proportion_preset"
-"SUPER+CTRL+S"       = "set_proportion,0.75"
-"SUPER+SHIFT+CTRL+S" = "set_proportion,0.25"
+"SUPER+SHIFT+E"      = "switch_proportion_preset"
+"SUPER+CTRL+E"       = "set_proportion,0.75"
+"SUPER+SHIFT+CTRL+E" = "set_proportion,0.25"
 
 # media transport
 #"XF86AudioPause" = "spawn_shell,playerctl play-pause"
+
+# only once while held
+[bind.default.norepeat]
+
+# screenshots, in ~/Pictures/Screenshots
+# choose an area, a window or a monitor, then Ctrl+C copies and Ctrl+S saves
+"SUPER+SHIFT+S"      = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call screenshot area"
+# taken at once, saved and copied: window, monitor, all monitors
+"SUPER+CTRL+S"       = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call screenshot window"
+"SUPER+ALT+S"        = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call screenshot monitor"
+"SUPER+CTRL+SHIFT+S" = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call screenshot full"
 
 # also work on the lock screen
 [bind.default.lock]

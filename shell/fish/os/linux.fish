@@ -229,3 +229,7 @@ set -q GHCUP_INSTALL_BASE_PREFIX[1]; or set GHCUP_INSTALL_BASE_PREFIX $HOME ; se
 
 ## Oh My Posh Setting
 oh-my-posh init fish --config $HOME/.config/fish/kushal.omp.json | source
+
+# Wasmer
+export WASMER_DIR="/home/almagest/.wasmer"
+[ -s "$WASMER_DIR/wasmer.sh" ] && source "$WASMER_DIR/wasmer.sh"
