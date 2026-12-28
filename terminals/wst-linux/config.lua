@@ -1,5 +1,14 @@
 return {
+  shell = "fish",
+  default_profile = "lush",
+
   profiles = {
+    lush = {
+      name = "lush",
+      shell = "fish",
+      starting_directory = "~",
+      command = "lush",
+    },
     fish = {
       name = "fish",
       shell = "fish",

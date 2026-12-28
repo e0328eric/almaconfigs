@@ -27,15 +27,15 @@
 theme roomy
 export EDITOR=nvim
 
-alias v=nvim
-alias h=hx
+alias v="nvim"
+alias h="hx"
 alias l="ls -al"
 alias nnn="ls --tui"
-alias lg=lazygit
-alias dyt=yt-dlp
+alias lg="lazygit"
+alias dyt="yt-dlp"
 alias getmusic="yt-dlp -x --audio-format m4a"
-alias pbcopy="win32yank.exe -i"
-alias archlinux="wsl.exe -d archlinux --cd '~' -u almagest"
+-- alias pbcopy="win32yank.exe -i"
+-- alias archlinux="wsl.exe -d archlinux --cd '~' -u almagest"
 
 alias hakwon="cd ~/pCloud/TeX_Documents/Hakwon"
 alias minireport="cd ~/pCloud/TeX_Documents/Mini_Report"
