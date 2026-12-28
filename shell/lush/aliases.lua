@@ -10,6 +10,9 @@ alias({
 	l = function(...)
 		return ls("-al", ...)
 	end,
+    nnn = function(...)
+        return ls("--tui", ...)
+    end,
 	lg = { "lazygit" },
 	dyt = { "yt-dlp" },
 	getmusic = { "yt-dlp", "-x", "--audio-format", "m4a" },

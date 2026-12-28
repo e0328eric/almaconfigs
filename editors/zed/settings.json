@@ -28,10 +28,10 @@
   "icon_theme": "Zed (Default)",
   "vim_mode": true,
   "relative_line_numbers": "enabled",
-  "ui_font_size": 14,
-  "buffer_font_size": 13.0,
+  "ui_font_size": 13,
+  "buffer_font_size": 12.0,
   "buffer_font_family": "FiraCode Nerd Font Mono",
-  "wrap_guides": [80],
+  "wrap_guides": [90],
   //"disable_ai": true,
   "terminal": {
     "dock": "bottom",
@@ -43,7 +43,7 @@
         "args": [
           "-NoExit",
           "-Command",
-          "&{Import-Module \"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\Microsoft.VisualStudio.DevShell.dll\"; Enter-VsDevShell b649b6c0 -SkipAutomaticLocation -DevCmdArguments \"-arch=x64 -host_arch=x64\"}; nu.exe",
+          "&{Import-Module \"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\Microsoft.VisualStudio.DevShell.dll\"; Enter-VsDevShell 9183897d -SkipAutomaticLocation -DevCmdArguments \"-arch=x64 -host_arch=x64\"}; lush.exe",
         ],
       },
     },
@@ -54,10 +54,32 @@
     "dark": "Night Owl Dark",
   },
   "languages": {
+    "glosso": {
+      "formatter": {
+        "external": {
+          "command": "glofmt",
+          "arguments": ["--stdin-filepath={buffer_path}"],
+        },
+      },
+    },
     "vesti": {
       "allow_rewrap": "anywhere",
-      "preferred_line_length": 80,
-      "soft_wrap": "preferred_line_length",
+      "preferred_line_length": 90,
+      "soft_wrap": "prefer_line",
+    },
+    "LaTeX": {
+      "allow_rewrap": "anywhere",
+      "preferred_line_length": 90,
+      "soft_wrap": "prefer_line",
+    },
+  },
+  // LuaSnip snippets (and autosnippets) from snippets.lua in this folder, via the
+  // autosnippet extension (C:\Users\almag\Github\autosnippet).
+  "lsp": {
+    "autosnippet": {
+      "settings": {
+        "snippet_files": ["%APPDATA%/Zed/snippets.lua"],
+      },
     },
   },
 }

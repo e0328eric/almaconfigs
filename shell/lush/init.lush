@@ -1,0 +1,48 @@
+-- Lush reads this file when it starts at the prompt, and again after `reload`.
+-- Remove the `--` in front of a line to try it.
+
+-- The editor that `config` opens this file with:
+-- export EDITOR=nvim
+
+-- Short names for commands, and abbreviations that are written out while you type:
+-- alias g="git"
+-- alias work="cd ~/projects/work"
+-- abbr gco="git checkout"
+
+-- Programs in other directories:
+-- add_path ~/bin
+
+-- Your own commands:
+-- function mkcd(name) mkdir -p $name && cd $name end
+
+-- Something to do whenever the directory changes, and a key:
+-- on("cd", () => ls())
+-- bind("ctrl+g", (line) => "git " .. line)
+
+-- What the prompt looks like (`theme` shows all themes), colours and other settings:
+-- theme roomy
+-- lush.colors.command = "bold blue"
+-- lush.options.greeting = false
+
+theme roomy
+export EDITOR=nvim
+
+alias v=nvim
+alias h=hx
+alias l="ls -al"
+alias nnn="ls --tui"
+alias lg=lazygit
+alias dyt=yt-dlp
+alias getmusic="yt-dlp -x --audio-format m4a"
+alias pbcopy="win32yank.exe -i"
+alias archlinux="wsl.exe -d archlinux --cd '~' -u almagest"
+
+alias hakwon="cd ~/pCloud/TeX_Documents/Hakwon"
+alias minireport="cd ~/pCloud/TeX_Documents/Mini_Report"
+alias notetaking="cd ~/pCloud/TeX_Documents/NoteTaking"
+alias homework="cd ~/pCloud/TeX_Documents/Homework"
+alias teachingf="cd ~/pCloud/TeX_Documents/TF"
+alias seminar="cd ~/pCloud/TeX_Documents/Seminar"
+alias papers="cd ~/pCloud/TeX_Documents/Papers"
+alias kindergarten="cd ~/pCloud/TeX_Documents/Kindergarten"
+alias vimconfig="cd ~/AppData/Local/nvim"

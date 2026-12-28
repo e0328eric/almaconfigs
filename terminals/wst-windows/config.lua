@@ -4,26 +4,31 @@
 -- Changing launch settings replaces affected shell sessions, interrupting running commands.
 -- Tabs, split layout, the terminal window, and scrollback remain available.
 
-local msvc_dev_num = "60eeb474"
+local msvc_dev_num = "9183897d"
 
 local function devshell(shell_bin)
+    local shell = ""
+    if shell_bin ~= nil then
+        shell = string.format("; & %s", shell_bin)
+    end
 	return string.format(
-		[[powershell.exe -NoLogo -NoProfile -NoExit -Command "& { Import-Module 'C:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\Microsoft.VisualStudio.DevShell.dll'; Enter-VsDevShell %s -SkipAutomaticLocation -DevCmdArguments '-arch=x64 -host_arch=x64'; & %s }"]],
+		[[powershell.exe -NoExit -Command "& { Import-Module 'C:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\Microsoft.VisualStudio.DevShell.dll'; Enter-VsDevShell %s -SkipAutomaticLocation -DevCmdArguments '-arch=x64 -host_arch=x64'%s }"]],
 		msvc_dev_num,
-		shell_bin
+		shell
 	)
 end
 
 return {
-	shell = "nushell", -- "powershell", "cmd", or "nushell" (nu.exe on PATH)
+	shell = "powershell", -- "powershell", "cmd", or "nushell" (nu.exe on PATH)
 	command = "", -- optional full command line; overrides shell when nonempty
-	default_profile = "lush_dev", -- empty string uses the top-level shell/command
+	default_profile = "powershell_dev", -- empty string uses the top-level shell/command
 
 	profiles = {
-		powershell = {
-			name = "Windows PowerShell",
+		powershell_dev = {
+			name = "Windows PowerShell Developer",
 			shell = "powershell",
 			starting_directory = "%USERPROFILE%",
+            command = devshell();
 		},
 		cmd = {
 			name = "Command Prompt",
@@ -88,7 +93,6 @@ return {
 		},
 	},
 	window_opacity = 0.80,
-
 	close_on_exit = true, -- close exited panes; last pane closes its tab, last tab the window
 
 	-- Unspecified actions keep their default keyboard shortcuts. Each supplied
@@ -108,7 +112,7 @@ return {
 			{ key = "Ctrl+Shift+1", profile = "lush_dev" },
 			{ key = "Ctrl+Shift+2", profile = "nushell_dev" },
 			{ key = "Ctrl+Shift+3", profile = "ucrt64" },
-			{ key = "Ctrl+Shift+4", profile = "powershell" },
+			{ key = "Ctrl+Shift+4", profile = "powershell_dev" },
 			{ key = "Ctrl+Shift+5", profile = "cmd" },
 		},
 		close_tab = "Ctrl+Shift+W",

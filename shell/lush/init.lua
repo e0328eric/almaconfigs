@@ -18,7 +18,7 @@ lush.config.syntax_highlighting = true -- Color Lua input at the prompt
 -- Selected themes run in a restricted Lua state; init.lua keeps normal shell access.
 lush.config.themes = lush.config.themes or {}
 
-lush.config.theme = "easy-term" -- "easy-term", "iterm2", or nil for plain
+lush.config.theme = "powerlevel10k_classic" -- "easy-term", "iterm2", or nil for plain
 lush.config.theme_options = { icons = true, git = true, time = true }
 
 -- Personal Lua aliases.
