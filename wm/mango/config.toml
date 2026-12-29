@@ -46,6 +46,8 @@ animation_type_close = "fade"
 
 # environment variables
 [env]
+# Chromium browsers (Vivaldi) only expose media controls when this is set
+"DBUS_SESSION_BUS_ADDRESS"     = "unix:path=/run/user/1000/bus"
 "QT_IM_MODULE"                 = "fcitx"
 "XMODIFIERS"                   = "@im=fcitx"
 "SDL_IM_MODULE"                = "fcitx"
@@ -174,9 +176,6 @@ animation_type_close = "fade"
 "SUPER+SHIFT+E"      = "switch_proportion_preset"
 "SUPER+CTRL+E"       = "set_proportion,0.75"
 "SUPER+SHIFT+CTRL+E" = "set_proportion,0.25"
-
-# media transport
-#"XF86AudioPause" = "spawn_shell,playerctl play-pause"
 
 # only once while held
 [bind.default.norepeat]
