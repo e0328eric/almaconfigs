@@ -246,3 +246,14 @@ layout_name = "scroller"
 app_id = '\.exe$'
 is_floating = 1
 is_open_silent = 1
+
+# Vivaldi notification popups (they set neither app_id nor title):
+# float in the top right corner, open without focus
+[[rule.window_rule]]
+app_id = '^$'
+title = '^$'
+is_floating = 1
+is_open_silent = 1
+no_border = 1
+offset_x = 100
+offset_y = -100
