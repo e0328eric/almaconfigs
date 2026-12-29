@@ -27,6 +27,8 @@
 theme roomy
 export EDITOR=nvim
 
+add_path ~/.local/bin
+
 alias v="nvim"
 alias h="hx"
 alias l="ls -al"
