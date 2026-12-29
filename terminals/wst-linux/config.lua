@@ -16,7 +16,7 @@ return {
     },
   },
 
-  font_family = "Fira Code",
+  font_family = "D2KodingLigature Nerd Font Mono",
   font_size = 13,
   font_ligatures = true,
   window_opacity = 0.75,
