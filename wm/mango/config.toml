@@ -98,8 +98,8 @@ animation_type_close = "fade"
 [bind.default]
 # main app binds
 "SUPER+Return"       = "spawn_shell,wst"
-"SUPER+SHIFT+Return" = "spawn_shell,vivaldi-stable"
-#"SUPER+CTRL+SHIFT+Return" = "spawn_shell,qutebrowser --target private-window"
+"SUPER+SHIFT+Return" = "spawn_shell,vivaldi --ozone-platform=wayland --enable-features=VaapiVideoDecoder,AcceleratedVideoDecodeLinuxGL, AcceleratedVideoDecodeLinuxZeroCopyGL"
+"SUPER+CTRL+SHIFT+Return" = "spawn_shell,vivaldi --ozone-platform=wayland --enable-features=VaapiVideoDecoder,AcceleratedVideoDecodeLinuxGL, AcceleratedVideoDecodeLinuxZeroCopyGL --incognito"
 "SUPER+Space"        = "spawn_shell,qs ipc -p ~/Github/alma-quickshell call launcher toggle"
 "SUPER+E"            = "spawn_shell,caja"
 "SUPER+SHIFT+Q"      = "killclient"
