@@ -48,3 +48,7 @@ alias seminar="cd ~/pCloud/TeX_Documents/Seminar"
 alias papers="cd ~/pCloud/TeX_Documents/Papers"
 alias kindergarten="cd ~/pCloud/TeX_Documents/Kindergarten"
 alias vimconfig="cd ~/AppData/Local/nvim"
+
+function unzipd(...)
+    for f in {...} do unzip $f -d ${path.stem(f)} end
+end

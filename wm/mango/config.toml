@@ -246,6 +246,12 @@ app_id = '\.exe$'
 is_floating = 1
 is_open_silent = 1
 
+# Steam (Proton) games: keep sending frames while the window is hidden, otherwise
+# the game stops at about 1 fps when it is scrolled off-screen or on another tag
+[[rule.window_rule]]
+app_id = '^steam_app_'
+force_render = 1
+
 # Vivaldi notification popups (they set neither app_id nor title):
 # float in the top right corner, open without focus
 [[rule.window_rule]]
