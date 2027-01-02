@@ -879,6 +879,7 @@ AMD 컴퓨터에서 장치가 쓰는 메모리를 관리한다
 | 로지텍 무선 수신기 | Device Drivers → HID bus support → Special HID drivers | `M` Logitech devices, 그 아래 `M` Logitech receivers full support |
 | 블루투스로 연결하는 Xbox 패드 | 같은 메뉴 | `M` Microsoft non-fully HID-compliant devices |
 | 펜 태블릿 | 같은 메뉴 | 와콤은 `M` Wacom Intuos/Graphire tablet support (USB), 다른 회사 제품은 `M` UC-Logic |
+| 지문 인식 | 없음 | 커널에서 바꿀 것이 없다. 설치와 설정은 7번의 ‘지문 인식’에 있다 |
 | 아이폰 USB 테더링 | Device Drivers → Network device support → USB Network Adapters | `M` Apple iPhone USB Ethernet driver |
 | zram 스왑 | Device Drivers → Block devices | `M` Compressed RAM block device support, 그 아래 `Y` zstd compression support |
 | ISO 파일 | Device Drivers → Block devices | `M` Loopback device support |
@@ -897,55 +898,59 @@ AMD 컴퓨터에서 장치가 쓰는 메모리를 관리한다
 
 ### 4-1. ufw 방화벽
 
-ufw는 iptables 규칙을 만들어 넣는 도구다. 그 규칙에 필요한 13개를 화면 순서대로 켠다. 빠진 채로 ufw를 켜면 규칙이 절반만 들어가 인터넷이 끊긴다.
+ufw는 iptables 규칙을 만들어 넣는 도구다. 그 규칙에 필요한 15개를 화면 순서대로 켠다. 빠진 채로 ufw를 켜면 규칙이 절반만 들어가 인터넷이 끊긴다.
 
 - [ ] **Networking support → Networking options → Network packet filtering framework (Netfilter) → Core Netfilter Configuration** 메뉴
-  - [ ] `M` Netfilter nf\_tables limit module · `NFT_LIMIT`\
+  - [x] `M` Netfilter nf\_tables limit module · `NFT_LIMIT`\
 막은 연결의 기록이 너무 많이 쌓이지 않게 횟수를 제한한다
-  - [ ] `M` Netfilter x\_tables over nf\_tables module · `NFT_COMPAT`\
+  - [x] `M` Netfilter x\_tables over nf\_tables module · `NFT_COMPAT`\
 iptables 명령으로 넣은 규칙을 nftables가 처리하게 한다. 이것을 먼저 켜야 아래 REJECT 항목이 보인다
-  - [ ] `M` LOG target support · `NETFILTER_XT_TARGET_LOG`\
+  - [x] `M` LOG target support · `NETFILTER_XT_TARGET_LOG`\
 막은 연결을 시스템 기록(dmesg)에 남긴다
-  - [ ] `M` “addrtype” address type match support · `NETFILTER_XT_MATCH_ADDRTYPE`\
+  - [x] `M` “addrtype” address type match support · `NETFILTER_XT_MATCH_ADDRTYPE`\
 이 컴퓨터로 온 패킷인지 가린다
-  - [ ] `M` “conntrack” connection tracking match support · `NETFILTER_XT_MATCH_CONNTRACK`\
+  - [x] `M` “comment” match support · `NETFILTER_XT_MATCH_COMMENT`\
+`ufw allow OpenSSH`처럼 앱 이름으로 연 규칙에 이름표를 붙인다
+  - [x] `M` “conntrack” connection tracking match support · `NETFILTER_XT_MATCH_CONNTRACK`\
 내가 시작한 연결의 답인지 가린다. 웹과 게임의 답을 들여보내는 규칙이 이것을 쓴다
-  - [ ] `M` “hl” hoplimit/TTL match support · `NETFILTER_XT_MATCH_HL`\
+  - [x] `M` “hl” hoplimit/TTL match support · `NETFILTER_XT_MATCH_HL`\
 IPv6 안내 신호가 같은 네트워크에서 온 것인지 확인한다
-  - [ ] `M` “multiport” Multiple port match support · `NETFILTER_XT_MATCH_MULTIPORT`\
+  - [x] `M` “limit” match support · `NETFILTER_XT_MATCH_LIMIT`\
+맨 위의 limit module과 짝이다. 없으면 ufw를 쓸 때마다 경고가 나온다
+  - [x] `M` “multiport” Multiple port match support · `NETFILTER_XT_MATCH_MULTIPORT`\
 `ufw allow 80,443/tcp`처럼 포트를 여러 개 한 번에 열 때 쓴다
-  - [ ] `M` “recent” match support · `NETFILTER_XT_MATCH_RECENT`\
+  - [x] `M` “recent” match support · `NETFILTER_XT_MATCH_RECENT`\
 `ufw limit`으로 짧은 시간에 되풀이되는 접속을 막을 때 쓴다
-- [ ] 한 단계 나와서 **IP: Netfilter Configuration** 메뉴
-  - [ ] `M` IP tables support (required for filtering/masq/NAT) · `IP_NF_IPTABLES`\
+- [x] 한 단계 나와서 **IP: Netfilter Configuration** 메뉴
+  - [x] `M` IP tables support (required for filtering/masq/NAT) · `IP_NF_IPTABLES`\
 아래 REJECT를 고르려면 켜야 한다
-  - [ ] `M` REJECT target support · `IP_NF_TARGET_REJECT`\
+  - [x] `M` REJECT target support · `IP_NF_TARGET_REJECT`\
 막은 연결에 곧바로 거절로 답한다
-- [ ] 한 단계 나와서 **IPv6: Netfilter Configuration** 메뉴
-  - [ ] `M` IP6 tables support (required for filtering) · `IP6_NF_IPTABLES`\
+- [x] 한 단계 나와서 **IPv6: Netfilter Configuration** 메뉴
+  - [x] `M` IP6 tables support (required for filtering) · `IP6_NF_IPTABLES`\
 아래 두 항목을 고르려면 켜야 한다
-  - [ ] `M` “rt” Routing header match support · `IP6_NF_MATCH_RT`\
+  - [x] `M` “rt” Routing header match support · `IP6_NF_MATCH_RT`\
 보안 문제로 폐기된 옛 IPv6 기능(RH0)을 쓰는 패킷을 버린다
-  - [ ] `M` REJECT target support · `IP6_NF_TARGET_REJECT`\
+  - [x] `M` REJECT target support · `IP6_NF_TARGET_REJECT`\
 IPv6 연결을 거절할 때 쓴다
 
 ### 4-2. ExpressVPN 공식 앱
 
 앱의 킬 스위치와 분할 터널링도 iptables 규칙으로 돌아간다. 4-1을 모두 켠 다음 아래 6개를 더 켠다. 앱의 소스는 공개되어 있지 않아서, 설치 구조가 같은 계열사 앱 [PIA의 공개 소스](https://github.com/pia-foss/desktop)를 기준으로 뽑았다.
 
-- [ ] **Networking support → Networking options → Network packet filtering framework (Netfilter) → Core Netfilter Configuration** 메뉴
-  - [ ] `M` nfmark target and match support · `NETFILTER_XT_MARK`\
+- [x] **Networking support → Networking options → Network packet filtering framework (Netfilter) → Core Netfilter Configuration** 메뉴
+  - [x] `M` nfmark target and match support · `NETFILTER_XT_MARK`\
 패킷에 표시를 붙인다. VPN으로 보낼 것과 그냥 보낼 것을 가르는 데 쓴다
-  - [ ] `M` “SNAT and DNAT” targets support · `NETFILTER_XT_NAT`\
+  - [x] `M` “SNAT and DNAT” targets support · `NETFILTER_XT_NAT`\
 패킷의 주소를 바꾼다. DNS 요청을 정해진 서버로 돌리는 데 쓴다
-  - [ ] `M` MASQUERADE target support · `NETFILTER_XT_TARGET_MASQUERADE`\
+  - [x] `M` MASQUERADE target support · `NETFILTER_XT_TARGET_MASQUERADE`\
 나가는 통로에 맞춰 보내는 쪽 주소를 바꾼다. 분할 터널링에 쓴다
-  - [ ] `M` “control group” match support · `NETFILTER_XT_MATCH_CGROUP`\
+  - [x] `M` “control group” match support · `NETFILTER_XT_MATCH_CGROUP`\
 어느 프로그램 묶음이 보낸 패킷인지 가린다. 분할 터널링에 쓴다
-  - [ ] `M` “owner” match support · `NETFILTER_XT_MATCH_OWNER`\
+  - [x] `M` “owner” match support · `NETFILTER_XT_MATCH_OWNER`\
 어느 그룹의 프로그램이 보낸 패킷인지 가린다. 킬 스위치가 VPN 프로그램만 통과시키는 데 쓴다
-- [ ] 두 단계 나와서 **Networking options** 메뉴의 아래쪽
-  - [ ] `Y` Network classid cgroup · `CGROUP_NET_CLASSID`\
+- [x] 두 단계 나와서 **Networking options** 메뉴의 아래쪽
+  - [x] `Y` Network classid cgroup · `CGROUP_NET_CLASSID`\
 프로그램 묶음에 번호를 붙인다. 위의 control group match가 이 번호를 본다. 3-16에서 껐던 항목이다
 
 여기까지 마치면 메인 화면에서 Esc를 두 번 누르고 `Yes`를 골라 저장한다.
@@ -987,7 +992,7 @@ done
 
 ```
 for s in NETFILTER_XTABLES NFT_LIMIT NFT_COMPAT NETFILTER_XT_TARGET_LOG NETFILTER_XT_MATCH_ADDRTYPE \
-  NETFILTER_XT_MATCH_CONNTRACK NETFILTER_XT_MATCH_HL NETFILTER_XT_MATCH_MULTIPORT NETFILTER_XT_MATCH_RECENT \
+  NETFILTER_XT_MATCH_COMMENT NETFILTER_XT_MATCH_CONNTRACK NETFILTER_XT_MATCH_HL NETFILTER_XT_MATCH_LIMIT NETFILTER_XT_MATCH_MULTIPORT NETFILTER_XT_MATCH_RECENT \
   IP_NF_TARGET_REJECT IP6_NF_MATCH_RT IP6_NF_TARGET_REJECT; do
   grep -q "^CONFIG_$s=[ym]" .config || echo "빠짐: $s"
 done
@@ -1003,7 +1008,7 @@ for s in TUN WIREGUARD NFT_NAT IP_MULTIPLE_TABLES IPV6_MULTIPLE_TABLES \
 done
 ```
 
-빠뜨린 항목이 있는지는 아래 두 숫자로 알 수 있다. 3번을 모두 했으면 161과 1484가 나온다. (선택) 40개를 건너뛰었으면 뒤의 숫자가 1534다. 4번에서 켠 것이 있으면 그만큼 늘어난다.
+아래 두 숫자로도 볼 수 있다. 161과 1484는 7.3.11에서 3번을 모두 하고 4번은 하나도 켜지 않았을 때만 나오는 숫자다. (선택) 40개를 건너뛰었으면 뒤의 숫자가 1534다. 남겨 둔 항목, 4번에서 켠 항목, 커널 버전에 따라 달라지므로, 숫자가 달라도 위의 점검 명령에서 아무것도 나오지 않았으면 빌드해도 된다.
 
 ```
 grep -c '=m$' .config
@@ -1034,6 +1039,15 @@ nvidia-smi
 
 순서대로 `7.3.11-gentoo-r1-almagentoo`, `/dev/ntsync`, `low-power balanced performance`가 들어 있는 줄, 그래픽카드 표가 나오면 된다.
 
+아래 목록은 `hwcheck.c`로 한 번에 검사할 수 있다. 파일이 있는 폴더에서 일반 사용자로 실행한다. 검사에 쓰는 명령이 없으면 `emerge --ask --oneshot`으로 먼저 설치한다.
+
+```
+gcc -O2 -Wall -o hwcheck hwcheck.c -lm
+./hwcheck
+```
+
+`./hwcheck 5`처럼 번호를 붙이면 목록에서 그 순서의 항목만 검사한다. `./hwcheck -a`는 묻거나 기다리지 않고, 자동으로 알 수 있는 것만 검사한다.
+
 - [x] Wi-Fi, 블루투스
   - Wi-Fi: `lspci -k`의 Wi-Fi 카드 아래에 `Kernel driver in use: rtw89_8852ce`가 나오고, 웹페이지가 열린다
   - 블루투스: `bluetoothctl show`에 `Powered: yes`가 나오고, 이어폰이나 마우스가 연결된다
@@ -1057,10 +1071,13 @@ nvidia-smi
 - [x] Steam 게임 하나
   - 게임을 켠 채로 `nvidia-smi`를 실행해 아래쪽 목록에 게임 이름이 나오면 NVIDIA로 돌고 있는 것이다
   - `fuser -v /dev/ntsync`에 프로그램이 나오면 Proton이 ntsync를 쓰고 있는 것이다. 나오지 않아도 게임은 된다
+- [ ] GPU 부하와 전력 제한
+  - 전력 서비스: `pgrep -l nvidia-powerd`에 이름이 나온다. 나오지 않으면 아래 ‘GPU 전력 제한 풀기’대로 한다
+  - GPU 부하: `./hwcheck 7`에서 평균 전력이 55W를 넘어 92W 이상 나온다
 
 **되돌리기:** 문제가 있으면 부트 메뉴에서 `7.3.11-gentoo-dist-bin`을 고른다. `gentoo-kernel-bin` 패키지는 지우지 않는다. 안 되는 장치는 dist-bin에서 `lspci -k`나 `lsmod`로 모듈 이름을 찾아 새 커널에서 켠다.
 
-**커널을 올릴 때:** 새 소스 디렉터리에 이 `.config`를 복사하고 `make oldconfig`로 새로 생긴 항목에만 답한다.
+**커널을 올릴 때:** 8번을 따라 한다.
 
 ### Fn+Q와 팬 확인
 
@@ -1083,24 +1100,64 @@ r=/sys/class/powercap/intel-rapl:0/energy_uj
 a=$(cat $r); sleep 10; b=$(cat $r); echo "$(( (b - a) / 10000000 )) W"
 ```
 
+### GPU 전력 제한 풀기 (nvidia-powerd)
+
+GPU는 기본으로 55W까지만 쓴다. NVIDIA의 `nvidia-powerd` 서비스를 켜면 CPU가 남긴 전력을 넘겨받아 115W까지 쓴다. 충전기를 꽂고 GPU가 바쁠 때만 작동한다([NVIDIA 문서](https://download.nvidia.com/XFree86/Linux-x86_64/535.98/README/dynamicboost.html)). 커널에서 더 켤 것은 없다.
+
+root로 실행한다. `emerge`의 확인 화면에서 `powerd`가 앞에 `-` 없이 나와야 한다. 드라이버 버전이 함께 올라가면 설치한 뒤 재부팅한다.
+
+```
+[ -d /etc/portage/package.use ] && F=/etc/portage/package.use/nvidia-drivers || F=/etc/portage/package.use
+echo "x11-drivers/nvidia-drivers powerd" >> "$F"
+emerge -av1 x11-drivers/nvidia-drivers
+rc-update add nvidia-powerd default
+rc-service nvidia-powerd start
+```
+
+충전기를 꽂고 Fn+Q를 빨강(`performance`)으로 둔 뒤, 일반 사용자로 확인한다.
+
+```
+./hwcheck 7
+```
+
+3DMark처럼 GPU에 무거운 그림을 34초 동안 그리게 하면서 전력, 클럭, 온도를 보여 준다. 평균이 92W(115W의 80%)를 넘으면 통과다. 서비스를 켜기 전에도 한 번 실행해 두면 차이를 볼 수 있다.
+
+서비스가 돌고 있는데도 전력이 낮으면 충전기를 꽂은 채 재부팅한다. 배터리로 부팅한 뒤 충전기를 꽂으면 GPU가 낮은 전력에 묶이는 [드라이버 버그](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1584)가 보고되어 있다.
+
 ### 방화벽 켜기 (ufw)
 
 ufw는 밖에서 먼저 들어오는 연결을 막고, 이 노트북에서 시작한 연결은 그대로 둔다. 4-1을 켜고 빌드한 커널로 부팅한 뒤에 한다. 그 전에 켜서 인터넷이 끊겼으면 root로 `ufw disable`을 실행한다.
 
-`/etc/portage/package.use`에 `net-firewall/iptables nftables` 한 줄을 넣고 root로 실행한다.
+다시 빌드해도 커널 이름은 그대로라서 `uname -r`로는 구분되지 않는다. 아래를 실행해 세 줄이 모두 `=m`으로 끝나면 4-1을 켠 커널로 부팅한 것이다.
 
 ```
-emerge -a net-firewall/iptables net-firewall/ufw
+zgrep -E 'NFT_COMPAT|NFT_LIMIT|XT_MATCH_CONNTRACK' /proc/config.gz
+```
+
+이제 root로 설치한다. 첫 두 줄은 iptables를 nftables 방식으로도 빌드하게 하는 USE 설정이다. `emerge`의 확인 화면에서 iptables의 `USE`에 `nftables`가 앞에 `-` 없이 나오면 진행한다.
+
+```
+[ -d /etc/portage/package.use ] && F=/etc/portage/package.use/iptables || F=/etc/portage/package.use
+echo "net-firewall/iptables nftables" >> "$F"
+emerge -av net-firewall/iptables net-firewall/ufw
 eselect iptables set xtables-nft-multi
+iptables -V
+```
+
+`iptables -V`에 `(nf_tables)`가 나오면 된다. `eselect`에서 `doesn't appear to be valid`가 나오면 USE 설정이 빠진 채로 설치된 것이니 첫 세 줄부터 다시 한다.
+
+`emerge`가 보여 주는 두 가지 경고는 넘어가도 된다. `NETFILTER_XT_MATCH_STATE`는 ufw의 규칙이 쓰지 않는다. FTP와 NetBIOS 모듈은 옛 방식의 FTP나 Samba를 쓸 때만 필요하다.
+
+이어서 ufw를 켠다.
+
+```
 rc-update add ufw boot
 rc-service ufw start
 ufw status verbose
 ```
 
-둘째 줄을 빠뜨리면 Gentoo 기본값인 옛 방식 iptables가 쓰여서 규칙이 들어가지 않는다. `emerge`가 `NETFILTER_XT_MATCH_COMMENT`, `LIMIT`, `STATE`가 꺼져 있다고 경고해도 넘어간다. 이 방식에서는 쓰지 않는다.
-
-- [ ] `Status: active`와 `Default: deny (incoming), allow (outgoing)`가 나온다
-- [ ] 웹페이지가 열린다
+- [x] `Status: active`와 `Default: deny (incoming), allow (outgoing)`가 나온다
+- [x] 웹페이지가 열린다
 - [ ] 재부팅한 뒤에도 두 가지가 그대로다
 
 Steam 원격 플레이나 SSH처럼 다른 기기가 이 노트북에 접속하는 기능은 막힌다. 쓰려면 그 포트만 연다. 아래는 SSH(22번)를 열고, 다시 닫는 예다.
@@ -1123,12 +1180,171 @@ rc-update del nftables default
 
 **공식 앱:** 4-1과 4-2를 켜고 빌드한 커널로 부팅한 뒤, 위의 ufw 설정까지 마치고 설치한다. 앱도 거기서 준비한 iptables를 쓴다. ufw와 앱은 함께 켜 둬도 된다. Gentoo는 [공식 지원 배포판](https://www.expressvpn.com/support/vpn-setup/app-for-linux/)이 아니다. 앱 설치 프로그램이 OpenRC에서 서비스를 제대로 등록하는지는 확인하지 못했다.
 
-**OpenVPN 파일:** 커널에서 더 켤 것이 없다. [설정 페이지의 Manual configuration](https://www.expressvpn.com/support/vpn-setup/manual-config-for-linux-with-openvpn/)에서 `.ovpn` 파일과 전용 사용자 이름, 비밀번호를 받고, root로 실행한다. 앱의 킬 스위치와 분할 터널링은 없다.
+**OpenVPN 파일:** 커널에서 더 켤 것이 없다. 앱의 킬 스위치와 분할 터널링은 없다. [설정 페이지의 Manual configuration](https://www.expressvpn.com/support/vpn-setup/manual-config-for-linux-with-openvpn/)에서 쓸 나라의 `.ovpn` 파일을 받고, 같은 화면에 적힌 사용자 이름과 비밀번호를 챙긴 뒤 아래를 따라 한다. 명령은 모두 root로 실행한다.
+
+#### OpenVPN: 설치와 파일 준비
 
 ```
 emerge -a net-vpn/openvpn
-openvpn --config 받은파일.ovpn
 ```
+
+받은 `.ovpn` 파일을 vim으로 열어 맨 아래에 세 줄을 붙인다. 파일에 IPv6 설정이 없어서, 인터넷 회선이 IPv6를 지원하면 그 통신이 VPN 밖으로 나갈 수 있다. 세 줄을 넣으면 연결된 동안 IPv6가 막힌다.
+
+```
+ifconfig-ipv6 fd15:53b6:dead::2/64 fd15:53b6:dead::1
+redirect-gateway ipv6
+block-ipv6
+```
+
+#### OpenVPN: 그때그때 켜고 끄기
+
+1. `openvpn --config 받은파일.ovpn`을 실행하고 사용자 이름과 비밀번호를 넣는다. `DEPRECATED`가 들어간 줄은 무시해도 된다.
+2. `Initialization Sequence Completed`가 나오면 연결된 것이다. 이때부터 브라우저와 Steam을 포함한 노트북의 모든 통신이 VPN으로 나간다. 이 터미널은 열어 둔다.
+3. 다른 터미널에서 `curl -4 https://ifconfig.me`를 실행해 집 IP와 다른 주소가 나오는지 본다.
+4. 끌 때는 연결한 터미널에서 Ctrl+C를 누른다. DNS도 원래대로 돌아온다.
+5. 나라를 바꾸려면 끄고, 그 나라의 `.ovpn` 파일로 다시 실행한다.
+
+#### OpenVPN: 서비스로 등록하기
+
+자주 쓰면 OpenRC 서비스로 등록한다. 한 번만 하면 된다. `tokyo`는 마음대로 정한 이름이다. 먼저 세 줄을 붙인 파일을 복사하고 서비스를 만든다.
+
+```
+cp 받은파일.ovpn /etc/openvpn/tokyo.conf
+ln -s openvpn /etc/init.d/openvpn.tokyo
+```
+
+`vim /etc/openvpn/tokyo.conf`로 열어, `auth-user-pass`라고만 적힌 줄을 이렇게 고친다.
+
+```
+auth-user-pass /etc/openvpn/expressvpn.auth
+```
+
+`vim /etc/openvpn/expressvpn.auth`로 새 파일을 만들어 첫 줄에 사용자 이름, 둘째 줄에 비밀번호만 적는다. 그리고 두 파일을 root만 읽을 수 있게 한다.
+
+```
+chmod 600 /etc/openvpn/tokyo.conf /etc/openvpn/expressvpn.auth
+```
+
+이제 이렇게 켜고, 확인하고, 끈다.
+
+```
+rc-service openvpn.tokyo start
+rc-service openvpn.tokyo status
+rc-service openvpn.tokyo stop
+```
+
+- `start` 직후의 `has started, but is inactive` 경고는 아직 연결 중이라는 뜻이다. `status`가 `started`로 바뀌어야 VPN으로 나간다.
+- 계속 `inactive`면 `openvpn --config /etc/openvpn/tokyo.conf`를 직접 실행해 이유를 본다. `AUTH_FAILED`면 사용자 이름이나 비밀번호가 틀린 것이다.
+- 부팅할 때 자동으로 켜려면 `rc-update add openvpn.tokyo default`를 실행한다.
+- 다른 나라도 이름만 바꿔 같은 방법으로 등록한다. `expressvpn.auth`는 함께 쓴다. 나라를 바꿀 때는 켜져 있는 것을 먼저 끈다.
+- openvpn이 꺼지면 통신은 바로 원래 회선으로 나간다.
+- 게임할 때는 끄는 편이 낫다. 게임 통신도 VPN 서버를 거쳐 핑이 늘어난다.
+
+### 지문 인식
+
+전원 버튼에 든 Goodix 지문 센서(`27c6:659a`)를 쓴다. 커널에서 더 켤 것은 없다. 센서는 `libfprint`가 USB로 직접 다루고, Gentoo 안정판 1.94.7이 이 센서를 지원한다.
+
+#### 지문: 설치와 등록
+
+root로 실행한다. `almagest`는 로그인 이름이다. `emerge`의 확인 화면에서 `pam`이 앞에 `-` 없이 나와야 한다.
+
+```
+emerge -a sys-auth/fprintd
+fprintd-enroll almagest
+fprintd-verify almagest
+```
+
+등록할 때는 전원 버튼을 누르지 말고 손가락만 12번쯤 댔다 뗀다. 마지막에 `verify-match`가 나오면 된다.
+
+이름을 빼고 root로 등록하면 지문이 root의 것이 되어 `doas`와 SDDM에서 쓸 수 없다. 이때는 root의 지문을 지우고 이름을 넣어 다시 등록한다. 지우지 않으면 `enroll-duplicate`가 나오며 거부된다.
+
+```
+fprintd-delete root
+fprintd-enroll almagest
+```
+
+#### 지문: doas에 쓰기
+
+PAM 파일을 고치는 동안에는 root 터미널을 하나 열어 둔다. 잘못 고쳤을 때 되돌리기 위해서다.
+
+`vim /etc/pam.d/doas`로 열어 첫 `auth` 줄 위에 `pam_fprintd.so` 줄을 넣는다. 파일은 이렇게 된다.
+
+```
+#%PAM-1.0
+auth            sufficient      pam_fprintd.so timeout=10
+auth            include         system-auth
+account         include         system-auth
+session         include         system-auth
+```
+
+다른 터미널에서 `doas id`로 시험한다. 지문이 맞으면 바로 통과하고, 틀리거나 10초 안에 대지 않으면 비밀번호를 묻는다.
+
+#### 지문: 로그인 화면(SDDM)에 쓰기
+
+`vim /etc/pam.d/sddm`으로 열어 `system-login`이 적힌 `auth` 줄 **위에** 두 줄을 넣는다. `auth` 부분은 이렇게 되고, 나머지는 그대로 둔다.
+
+```
+auth   [success=1 new_authtok_reqd=1 default=ignore]   pam_unix.so try_first_pass likeauth nullok
+auth   sufficient   pam_fprintd.so timeout=10
+auth        substack    system-login
+-auth       optional    pam_gnome_keyring.so
+-auth       optional    pam_kwallet5.so
+```
+
+두 줄이 `system-login` 아래에 있으면 지문이 맞아도 로그인되지 않는다.
+
+비밀번호를 치면 평소처럼 로그인된다. 지문으로 들어가려면 비밀번호 칸을 비운 채 Enter를 누르고 손가락을 댄다. 직접 만든 SDDM 테마에서는 지문을 대라는 안내가 나오지 않고, 빈 칸일 때 로그인 버튼은 눌리지 않는다.
+
+- SDDM에서는 지문 실패도 로그인 실패로 센다. 세 번 연속 실패하면 비밀번호가 10분 동안 막힌다. root로 `faillock --user almagest --reset`을 실행하면 바로 풀린다.
+- 윈도우에서도 지문을 쓰면 다른 손가락을 등록한다. 같은 손가락이면 센서에 있던 윈도우 쪽 지문이 지워질 수 있다. 손가락은 `fprintd-enroll -f left-index-finger almagest`처럼 고른다.
+
+잘 되는지는 이 세 가지로 확인한다.
+
+- [ ] `fprintd-verify almagest`에서 `verify-match`가 나온다
+- [ ] `doas id`가 지문으로 통과된다
+- [ ] 로그인 화면에서 빈 칸에 Enter를 누르고 지문으로 들어간다
+
+## 8. 새 버전으로 올릴 때
+
+쓰던 `.config`를 새 소스로 옮겨 빌드한다. 3번과 4번은 다시 하지 않는다. 명령은 root로 실행하고, 버전은 7.3.11에서 7.4.0으로 올릴 때를 예로 적었다.
+
+### 8-1. NVIDIA 확인
+
+7.3에서 7.4로 갈 때처럼 둘째 숫자가 바뀔 때만 한다. 7.4.0에서 7.4.1로 갈 때처럼 끝 숫자만 바뀌면 건너뛴다.
+
+```
+emerge --sync
+grep MODULES_KERNEL_MAX /var/db/repos/gentoo/x11-drivers/nvidia-drivers/*.ebuild
+```
+
+`nvidia-smi`에 나오는 드라이버 버전의 줄을 찾아, 거기 적힌 숫자까지만 올린다. 새 커널이 그보다 높으면 숫자가 바뀔 때까지 기다린다. 2027년 1월 1일에 620.85.02는 `7.4`다.
+
+### 8-2. 설정 옮기기
+
+새 소스는 `emerge -auvDU @world`를 할 때 함께 받아진다. `eselect kernel list`에 없으면 `emerge -a sys-kernel/gentoo-sources`로 받는다. 1번의 `7.3*` 줄은 7.3만 받으므로, 그 줄을 쓰고 있으면 `7.4*`로 적은 줄을 하나 더 넣는다.
+
+```
+eselect kernel set linux-7.4.0-gentoo-r1
+cd /usr/src/linux
+cp ../linux-7.3.11-gentoo-r1/.config .
+make oldconfig
+```
+
+`make oldconfig`는 새로 생긴 항목만 묻는다. 모두 Enter(기본값)로 넘긴다. 7.4.0에서는 18개쯤이다. 끝나면 6번의 `빠짐:` 점검 명령을 다시 붙여 넣고, 아무것도 나오지 않으면 빌드한다. 6번의 161과 1484는 7.3.11용 숫자라서 비교하지 않는다.
+
+### 8-3. 빌드와 확인
+
+```
+make -j32
+make modules_install
+emerge -a @module-rebuild
+make install
+grub-mkconfig -o /boot/grub/grub.cfg
+```
+
+- `emerge -a @module-rebuild`는 매번 한다. 빼먹으면 새 커널에 NVIDIA 모듈이 없어 화면이 나오지 않을 수 있다.
+- 재부팅한 뒤 `uname -r`에 새 버전이 나오는지 보고, 화면, Wi-Fi, 소리를 확인한다.
+- 이상이 없는지 확인할 때까지 이전 커널은 지우지 않는다. 문제가 있으면 GRUB의 `Advanced options for Gentoo GNU/Linux`에서 이전 커널을 고른다.
 
 ## 확인한 범위
 
@@ -1136,7 +1352,17 @@ openvpn --config 받은파일.ovpn
 
 3번을 마친 설정은 오류 없이 빌드됐고, 커널 이미지는 9MB, 모듈은 29MB였다. NVMe와 btrfs `@` 구조를 따라 만든 UEFI 가상머신에서 initramfs로 부팅됐고, `/efi`와 USB 메모리가 잡혔다. 드라이버 51개 중 50개가 올라왔고, 나머지 `coretemp`는 가상머신에 CPU 온도 센서가 없어서 실패했다. NVIDIA 620.85.02 모듈도 이 커널에 맞게 빌드됐다. 4번 표도 Docker를 빼고 빌드까지 확인했다.
 
-4-1과 BitLocker 항목은 이 노트북의 최종 설정 파일에서 출발해 menuconfig로 켜고 빌드했다. 가상머신에서 PIA의 방화벽 규칙을 옮긴 명령 170개가 모두 들어갔고(켜기 전에는 43개가 거부됐다), 킬 스위치와 분할 터널링이 패킷을 막고 나누는 것을 확인했다. OpenVPN과 WireGuard 터널, 한글 이름 파일이 든 FAT32, exFAT, NTFS USB 메모리, BitLocker USB 메모리도 됐다. ExpressVPN 앱 자체는 설치해 보지 않았다.
+4-1, 4-2와 BitLocker 항목은 이 노트북의 최종 설정 파일에서 출발해 menuconfig로 켜고 빌드했다. 가상머신에서 ufw 0.36.2를 켜자 밖에서 들어오는 연결만 막혔고, `ufw allow 22/tcp`로 연 포트는 열렸다. 4-1이 없는 커널에서는 ufw를 켜는 순간 모든 연결이 끊겼다.
+
+4-2까지 켠 커널에서는 PIA의 방화벽 규칙을 옮긴 명령 170개가 모두 들어갔다. 킬 스위치와 분할 터널링이 패킷을 막고 나눴으며, 킬 스위치는 ufw와 함께 켜도 작동했다. OpenVPN과 WireGuard 터널, 한글 이름 파일이 든 FAT32, exFAT, NTFS USB 메모리, BitLocker USB 메모리도 됐다. ExpressVPN 앱 자체는 설치해 보지 않았다.
+
+OpenVPN 사용법은 ExpressVPN 서버가 아니라 같은 옵션을 쓰는 시험 서버로 확인했다. 4-2까지 켠 커널에서 ufw를 켠 채 OpenVPN 2.7.8로 연결하고 끊었고, Gentoo의 서비스 스크립트도 OpenRC 0.64.4에서 작동했다. IPv6는 세 줄을 넣기 전에는 VPN 밖으로 나갔고, 넣은 뒤에는 막혔다.
+
+지문 인식은 가상 센서와 Gentoo의 PAM 설정으로 시험했다. `doas`와 SDDM용 설정 모두 맞는 지문은 통과시켰고, 틀린 지문은 막았다. 실제 센서에서는 `fprintd-verify`가 되는 것까지 확인했고, 실제 SDDM 화면에서는 시험하지 않았다.
+
+8번은 4-2까지 켠 설정을 7.4.0으로 옮겨 시험했다. 새 항목 18개에 Enter만 눌러도 6번의 점검을 통과했다. 빌드한 커널은 가상머신에서 부팅됐고, ufw와 OpenVPN이 작동했다. NVIDIA 620.85.02 모듈도 이 커널에 맞게 빌드됐다. 소스를 받는 명령은 Portage 3.0.82.2에서 시험용 패키지로 확인했다. Gentoo 패치가 들어간 7.4.0 소스와 실제 노트북에서는 시험하지 않았다.
+
+`hwcheck`는 4-2까지 켠 7.4.0 커널의 가상머신에서 소리, 웹캠, 화면 밝기, 절전, USB 메모리, SD 카드, 게임패드 검사를 시험했다. GPU 부하는 소프트웨어 그래픽 드라이버로 돌렸고, 전력은 620.85.02의 `nvidia-smi`에 가짜 GPU 값을 넣어 시험했다. 실제 NVIDIA GPU와 `nvidia-powerd`로는 시험하지 않았다.
 
 실제 Legion 노트북에서의 동작은 7번 목록으로 직접 확인한다. 게임 FPS는 재지 않았다. 빌드는 GCC 13으로 확인했고, 이 노트북의 GCC 16으로는 확인하지 못했다.
 

@@ -26,6 +26,10 @@ scroller_proportion_preset  = [0.5, 1.0]
 # Overview
 enable_hotarea = 0
 
+# XWayland
+# Give X11 apps (Proton games) the real pixel resolution instead of the scaled one
+xwayland_ignore_scale = 1
+
 # Themes
 # border settings
 border_px            = 3  # Border width in pixels
@@ -164,7 +168,8 @@ animation_type_close = "fade"
 "SUPER+SHIFT+8" = "tag,8"
 "SUPER+SHIFT+9" = "tag,9"
 
-"SUPER+SHIFT+Z" = "toggleoverview"
+# log out (quits mango at once, without asking)
+"SUPER+SHIFT+Z" = "quit"
 
 # floating resize only
 "SUPER+ALT+SHIFT+left"  = "resizewin,-10,+0"

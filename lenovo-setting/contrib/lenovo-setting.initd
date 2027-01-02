@@ -1,0 +1,16 @@
+#!/sbin/openrc-run
+# Applies /etc/lenovo-setting.toml once at boot.
+
+description="Apply Lenovo laptop settings"
+config="/etc/lenovo-setting.toml"
+
+depend() {
+	need localmount
+	after modules
+}
+
+start() {
+	ebegin "Applying Lenovo settings"
+	/usr/local/bin/lenovo-setting apply "$config"
+	eend $?
+}
