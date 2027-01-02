@@ -75,6 +75,7 @@ local function set_layout(layout)
     local workspace = hl.get_active_workspace()
     if workspace then
         hl.workspace_rule({ workspace = workspace.addressable_name, layout = layout })
+        hl.dispatch(dsp.event("layout")) -- quickshell 바의 레이아웃 아이콘을 바꾼다
     end
 end
 

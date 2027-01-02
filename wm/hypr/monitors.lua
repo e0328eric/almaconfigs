@@ -1,6 +1,6 @@
 -- 배율은 해상도가 나누어떨어져야 한다. 2560x1600에서 1.5는 쓸 수 없어서 1.6을 쓴다.
 --
--- quickshell의 디스플레이 설정에 저장한 값이 있으면 로그인한 뒤 그 값이 다시 적용된다.
+-- quickshell의 디스플레이 설정에서 저장한 모니터 조합은 그 값이 여기보다 우선한다.
 
 hl.monitor({ output = "",      mode = "preferred",         position = "auto", scale = "auto" })
 hl.monitor({ output = "eDP-1", mode = "3200x2000@165.001", position = "0x0",  scale = 2 })

@@ -73,6 +73,8 @@ hl.config({
         force_default_wallpaper = 0,
         disable_hyprland_logo   = true,
         render_unfocused_fps    = 60, -- rules.lua의 render_unfocused 창에 적용된다
+        -- 잠긴 동안 quickshell이 죽어도 다시 켜지면 비밀번호를 넣을 수 있게 한다
+        allow_session_lock_restore = true,
     },
 })
 
